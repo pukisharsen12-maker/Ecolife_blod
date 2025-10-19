@@ -1,0 +1,92 @@
+/* style.css — чисті стилі для таблиці-лендінгу */
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: #f3f8f4;
+  margin: 0;
+  padding: 20px 0;
+  color: #213f2a;
+}
+table.layout {
+  width: 92%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+table.layout td {
+  padding: 18px;
+  border-bottom: 1px solid #e6f0e8;
+}
+.header {
+  background: linear-gradient(90deg, #e8f5e9, #c8e6c9);
+  text-align: center;
+}
+.header-inner h1 {
+  margin: 6px 0 4px;
+  color: #1b5e20;
+  font-size: 36px;
+  letter-spacing: 1px;
+}
+.tagline {
+  margin: 0;
+  color: #2e7d32;
+}
+.menu-row .menu {
+  background: #f1f8f2;
+  text-align: center;
+  font-weight: 600;
+}
+.menu-row .menu a {
+  color: #1b5e20;
+  text-decoration: none;
+}
+.content-row .main {
+  width: 70%;
+  vertical-align: top;
+}
+.content-row .sidebar {
+  width: 30%;
+  vertical-align: top;
+  background: #fbfff6;
+}
+.content-row img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 12px;
+  display: block;
+}
+.lead {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.footer {
+  text-align: center;
+  background: #e6f4e8;
+  color: #2e7d32;
+  font-size: 14px;
+}
+.sidebar form input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #dfeee0;
+  border-radius: 6px;
+}
+.sidebar form button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.sidebar form button:hover {
+  opacity: 0.95;
+}
+@media (max-width: 700px) {
+  table.layout, table.layout td { width: 96%; }
+  .content-row .main, .content-row .sidebar { display: block; width: 100%; }
+}
